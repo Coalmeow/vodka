@@ -123,6 +123,9 @@ pub struct Config {
     pub paths: Paths,
     pub launch: LaunchOptions,
     pub theme: Theme,
+    /// The language the interface is in (`en`, `zh-CN`, `zh-TW`), which the
+    /// game is given so that its panels speak the same.
+    pub language: Option<String>,
 }
 
 impl Config {
