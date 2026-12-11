@@ -914,7 +914,7 @@ export const zhTW: Record<TextKey, string | { one: string; other: string }> = {
   "setting.weapon_max_texture_quality.label": "武器貼圖上限",
   "setting.world_height_shadow_quality.about": "世界高度圖陰影的品質。",
   "setting.world_height_shadow_quality.label": "高度圖陰影品質",
-  "settings.appearance.language.desc": "啟動器的介面語言。遊戲內覆蓋層（F9 / F10）仍為英文。",
+  "settings.appearance.language.desc": "啟動器和遊戲內覆蓋層（F9 / F10）的介面語言。",
   "settings.appearance.language.label": "語言",
   "settings.appearance.palette.desc": "分別微調啟動器和覆蓋層的背景、表面、文字和強調色。",
   "settings.appearance.palette.label": "調色盤工作室",

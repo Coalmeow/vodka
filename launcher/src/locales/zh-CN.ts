@@ -914,7 +914,7 @@ export const zhCN: Record<TextKey, string | { one: string; other: string }> = {
   "setting.weapon_max_texture_quality.label": "武器纹理上限",
   "setting.world_height_shadow_quality.about": "世界高度图阴影的质量。",
   "setting.world_height_shadow_quality.label": "高度图阴影质量",
-  "settings.appearance.language.desc": "启动器的界面语言。游戏内覆盖层（F9 / F10）仍为英文。",
+  "settings.appearance.language.desc": "启动器和游戏内覆盖层（F9 / F10）的界面语言。",
   "settings.appearance.language.label": "语言",
   "settings.appearance.palette.desc": "分别微调启动器和覆盖层的背景、表面、文字和强调色。",
   "settings.appearance.palette.label": "调色板工作室",

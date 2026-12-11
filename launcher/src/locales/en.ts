@@ -919,7 +919,7 @@ export const en = {
   "setting.weapon_max_texture_quality.label": "Weapon texture limit",
   "setting.world_height_shadow_quality.about": "Quality of the world height-map shadows.",
   "setting.world_height_shadow_quality.label": "Height-map shadow quality",
-  "settings.appearance.language.desc": "Interface language of the launcher. The in-game overlays (F9 / F10) stay in English.",
+  "settings.appearance.language.desc": "Interface language of the launcher and of the in-game overlays (F9 / F10).",
   "settings.appearance.language.label": "Language",
   "settings.appearance.palette.desc": "Fine-tune individual background, surface, text, and accent colors for both launcher and overlays.",
   "settings.appearance.palette.label": "Palette Studio",
