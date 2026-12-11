@@ -4467,6 +4467,7 @@ async function main(): Promise<void> {
   mountShell()
   boot = await invoke<Bootstrap>('bootstrap')
   config = boot.config
+  config.language = locale()
   definitions = new Map(boot.definitions.map(def => [def.key, def]))
 
   await Promise.all([
@@ -4522,6 +4523,8 @@ async function main(): Promise<void> {
   applyThemeToDocument(config.theme)
   wireEvents()
   onLocaleChange(() => {
+    config.language = locale()
+    void saveConfig()
     mountShell()
     renderPane()
     renderNotice()

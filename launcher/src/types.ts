@@ -56,6 +56,8 @@ export interface Config {
   paths: Paths
   launch: LaunchOptions
   theme: Theme
+  /** The language the interface is in, which the game's panels are given. */
+  language?: string
 }
 
 export interface Definition {
